@@ -116,7 +116,7 @@ const TOPBAR_BTN =
 
 // Mã PIN Giáo viên: chỉ lưu MÃ BĂM SHA-256 (không lưu chữ số gốc trong mã nguồn).
 // Đổi PIN: tính SHA-256 của mã mới (dạng hex chữ thường) rồi thay chuỗi dưới đây.
-const TEACHER_PIN_SHA256 = '078bfc92974164acb84c7ac27c09dcf1590dd6e008295ba303173c0229cf1721';
+const TEACHER_PIN_SHA256 = 'a62448e3d21df10af0d8e3f450574b9a88eeb42c05b70bec859b83e0691a27f1';
 
 async function verifyTeacherPin(pin) {
   try {
